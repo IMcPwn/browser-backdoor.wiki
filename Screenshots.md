@@ -1,3 +1,5 @@
+The black spaces in text are redacted unique identifiers for sessions.
+
 The command line console
 ![](screenshots/BbsConsole.png)
 
