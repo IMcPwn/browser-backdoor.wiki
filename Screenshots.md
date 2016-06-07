@@ -1,16 +1,18 @@
-The black spaces in text are redacted unique identifiers for sessions.
+# Screenshots of the program
 
-The command line console
-![](screenshots/BbsConsole.png)
+The blank space in the pictures where it looks like there is missing text is redacted unique identifiers for sessions.
 
-The help screen (text will change over time)
-![](screenshots/BbsHelp.png)
+- The command line console with default configuration.
+![https://github.com/IMcPwn/browser-backdoor/wiki/screenshots/BbsConsole.png](screenshots/BbsConsole.png)
 
-Session open
-![](screenshots/BbsSessionOpen.png)
+- The help screen (text will change over time).
+![https://github.com/IMcPwn/browser-backdoor/wiki/screenshots/BbsHelp.png](screenshots/BbsHelp.png)
 
-Send commands to all sessions
-![](screenshots/BbsCommandAllSessions.png)
+- What it looks like when a session is opened.
+![https://github.com/IMcPwn/browser-backdoor/wiki/screenshots/BbsSessionOpen.png](screenshots/BbsSessionOpen.png)
 
-Target a specific session and take a screenshot of it
-![](screenshots/BbsScreenshot.png)
+- Sending a command to all sessions.
+![https://github.com/IMcPwn/browser-backdoor/wiki/screenshots/BbsCommandAllSessions.png](screenshots/BbsCommandAllSessions.png)
+
+- Targeting a specific session then taking a screenshot of the client.
+![https://github.com/IMcPwn/browser-backdoor/wiki/screenshots/BbsScreenshot.png](screenshots/BbsScreenshot.png)
