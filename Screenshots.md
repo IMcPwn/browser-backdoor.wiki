@@ -8,7 +8,7 @@ The blank space in the pictures where it looks like there is missing text are re
 - The help screen (text will change over time).
 ![https://github.com/IMcPwn/browser-backdoor/wiki/screenshots/BbsHelp.png](screenshots/BbsHelp.png)
 
-- What it looks like when a session is opened (2 in this case).
+- What it looks like when a session is opened (3 in this case).
 ![https://github.com/IMcPwn/browser-backdoor/wiki/screenshots/BbsSessionOpen.png](screenshots/BbsSessionOpen.png)
 
 - Sending a command to all sessions (as seen by session ID -1).
