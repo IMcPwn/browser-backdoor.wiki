@@ -1,4 +1,4 @@
-# Screenshots of the program
+# Screenshots of the console
 
 The blank space in the pictures where it looks like there is missing text are redacted unique identifiers for sessions.
 
