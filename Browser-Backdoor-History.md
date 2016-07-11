@@ -1,0 +1,1 @@
+The short history of Browser Backdoor can be seen at IMcPwn's blog post: [http://carleton.tech/browser-backdoor](http://carleton.tech/browser-backdoor)
