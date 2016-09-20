@@ -14,7 +14,7 @@ The blank space in the pictures where it looks like there is missing text are re
 
     ![https://github.com/IMcPwn/browser-backdoor/wiki/images/BbsSessionOpen.png](images/BbsSessionOpen.png)
 
-- Sending a command to all sessions (as seen by session ID -1). (The syntax has changed a bit, you would now just type ```2 + 2``` instead of ~~return 2 + 2;~~).
+- Sending a command to all sessions (as seen by session ID -1). (The syntax has changed a bit, you would now just type ```2 + 2``` instead of "return 2 + 2;").
 
     ![https://github.com/IMcPwn/browser-backdoor/wiki/images/BbsCommandAllSessions.png](images/BbsCommandAllSessions.png)
 
