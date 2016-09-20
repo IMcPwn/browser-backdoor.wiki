@@ -1,1 +1,1 @@
-The short history of Browser Backdoor can be seen at IMcPwn's blog post: [http://carleton.tech/browser-backdoor](http://carleton.tech/browser-backdoor)
+The short history of Browser Backdoor can be viewed on IMcPwn's blog post: [https://imcpwn.com/browser-backdoor](https://imcpwn.com/browser-backdoor)
